@@ -219,7 +219,7 @@ java -cp ".:lib/mysql-connector-java.jar:src" org.example.imobiliaria.Main
 
 #### Cadastro de Imóvel
 ```
-Endereço: Rua das Flores, 123 - Centro, Joinville/SC
+Endereço: Rua das Flores dos Santos, 123 - Centro, Joinville/SC
 Tipo: Casa
 Número de quartos: 3
 Número de banheiros: 2  
